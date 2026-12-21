@@ -1,0 +1,81 @@
+apply plugin: 'com.android.application'
+
+def keystorePropertiesFile = rootProject.file("keystore.properties")
+def keystoreProperties = new Properties()
+def hasKeystoreProperties = keystorePropertiesFile.exists()
+
+if (hasKeystoreProperties) {
+	keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+}
+
+android {
+	namespace "Pix.Splice"
+	compileSdk 37
+
+	defaultConfig {
+		applicationId "Pix.Splice"
+		minSdk 21
+		targetSdk 37
+		versionCode 1
+		versionName "1"
+	}
+
+	androidResources {
+		localeFilters.addAll(["zh", "en"])
+	}
+
+	dependenciesInfo {
+		includeInApk = false
+		includeInBundle = false
+	}
+
+	packaging {
+		resources {
+			excludes += [
+				'/META-INF/{AL2.0,LGPL2.1}',
+				'/META-INF/*.version',
+				'/META-INF/*.kotlin_module',
+				'/kotlin/**',
+				'/DebugProbesKt.bin',
+				'/kotlin-tooling-metadata.json'
+			]
+		}
+	}
+
+	signingConfigs {
+		release {
+			if (hasKeystoreProperties) {
+				storeFile file(keystoreProperties['storeFile'])
+				storePassword keystoreProperties['storePassword']
+				keyAlias keystoreProperties['keyAlias']
+				keyPassword keystoreProperties['keyPassword']
+			}
+		enableV1Signing = true
+		enableV2Signing = true
+		enableV3Signing = true
+		enableV4Signing = true
+		}
+	}
+
+	buildTypes {
+		release {
+			minifyEnabled true
+			shrinkResources true
+			proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+
+			if (hasKeystoreProperties) {
+				signingConfig signingConfigs.release
+			}
+		}
+	}
+
+	compileOptions {
+		sourceCompatibility JavaVersion.VERSION_17
+		targetCompatibility JavaVersion.VERSION_17
+	}
+}
+
+dependencies {
+	implementation 'androidx.appcompat:appcompat:1.7.1'
+	implementation 'androidx.recyclerview:recyclerview:1.4.0'
+}

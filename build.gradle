@@ -1,0 +1,22 @@
+buildscript {
+	ext.build_gradle_version = '9.1.1'
+
+	repositories {
+		google()
+		mavenCentral()
+	}
+	dependencies {
+		classpath "com.android.tools.build:gradle:$build_gradle_version"
+	}
+}
+
+allprojects {
+	repositories {
+		google()
+		mavenCentral()
+	}
+}
+
+task clean(type: Delete) {
+	delete rootProject.layout.buildDirectory
+}

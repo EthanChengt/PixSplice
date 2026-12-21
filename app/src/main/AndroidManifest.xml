@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest
+	xmlns:android="http://schemas.android.com/apk/res/android">
+
+	<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+		android:maxSdkVersion="28" />
+
+	<application
+		android:name=".PinjianApplication"
+		android:allowBackup="false"
+		android:icon="@drawable/ic_launcher"
+		android:largeHeap="true"
+		android:label="@string/app_name"
+		android:theme="@style/AppTheme"
+		android:enableOnBackInvokedCallback="true"
+		android:resizeableActivity="true">
+
+		<activity
+			android:name=".MainActivity"
+			android:label="@string/app_name"
+			android:exported="true">
+			<intent-filter>
+				<action android:name="android.intent.action.MAIN"/>
+
+				<category android:name="android.intent.category.LAUNCHER"/>
+			</intent-filter>
+		</activity>
+
+		<activity
+			android:name=".EditActivity"
+			android:label="@string/app_name"
+			android:exported="false"
+			android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+			android:windowSoftInputMode="adjustResize"
+			android:theme="@style/AppTheme.Editor" />
+
+		<activity
+			android:name=".BatchActivity"
+			android:label="@string/app_name"
+			android:exported="false"
+			android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+			android:windowSoftInputMode="adjustResize"
+			android:theme="@style/AppTheme.Editor" />
+
+		<activity
+			android:name=".LongImageActivity"
+			android:label="@string/app_name"
+			android:exported="false"
+			android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+			android:windowSoftInputMode="adjustResize"
+			android:theme="@style/AppTheme.Editor" />
+
+		<activity
+			android:name=".UpscaleActivity"
+			android:label="@string/app_name"
+			android:exported="false"
+			android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+			android:windowSoftInputMode="adjustResize"
+			android:theme="@style/AppTheme.Editor" />
+
+	</application>
+
+</manifest>

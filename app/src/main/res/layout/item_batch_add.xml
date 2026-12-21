@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Pix.Splice.SquareFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:layout_margin="4dp"
+	android:clickable="true"
+	android:focusable="true"
+	android:background="@drawable/bg_batch_add_button">
+
+	<ImageView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:src="@drawable/ic_batch_add" />
+
+</Pix.Splice.SquareFrameLayout>

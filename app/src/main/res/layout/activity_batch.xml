@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:id="@+id/batchRootLayout"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	android:background="@color/surfaceBackground">
+
+	<RelativeLayout
+		android:layout_width="match_parent"
+		android:layout_height="52dp">
+
+		<TextView
+			android:id="@+id/btnBatchBack"
+			android:layout_width="wrap_content"
+			android:layout_height="match_parent"
+			android:layout_alignParentStart="true"
+			android:gravity="center_vertical"
+			android:paddingLeft="16dp"
+			android:paddingRight="16dp"
+			android:text="@string/btn_back"
+			android:textSize="16sp"
+			android:textColor="@color/textPrimary"
+			android:clickable="true"
+			android:focusable="true"
+			android:background="?android:attr/selectableItemBackground" />
+
+		<TextView
+			android:id="@+id/tvBatchSelectedCount"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_centerInParent="true"
+			android:textSize="14sp"
+			android:textColor="@color/textSecondary"
+			tools:text="已选择 3 张图片" />
+
+	</RelativeLayout>
+
+	<androidx.recyclerview.widget.RecyclerView
+		android:id="@+id/rvBatchImages"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="1"
+		android:paddingLeft="8dp"
+		android:paddingRight="8dp"
+		android:clipToPadding="false" />
+
+	<RelativeLayout
+		android:id="@+id/batchBottomBar"
+		android:layout_width="match_parent"
+		android:layout_height="64dp"
+		android:background="@color/bottomBarBackground"
+		android:paddingLeft="12dp"
+		android:paddingRight="12dp">
+
+		<Button
+			android:id="@+id/btnBatchTemplate"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_alignParentStart="true"
+			android:layout_centerVertical="true"
+			android:text="@string/btn_template"
+			android:background="@drawable/bg_button_secondary_light"
+			android:textColor="@color/colorPrimary"
+			android:textSize="14sp"
+			android:paddingLeft="20dp"
+			android:paddingRight="20dp"
+			android:paddingTop="11dp"
+			android:paddingBottom="11dp" />
+
+		<Button
+			android:id="@+id/btnBatchSave"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_alignParentEnd="true"
+			android:layout_centerVertical="true"
+			android:text="@string/btn_save"
+			android:background="@drawable/bg_button_primary"
+			android:textColor="@color/white"
+			android:textSize="14sp"
+			android:paddingLeft="24dp"
+			android:paddingRight="24dp"
+			android:paddingTop="11dp"
+			android:paddingBottom="11dp" />
+
+		<LinearLayout
+			android:id="@+id/batchSizeDisplayContainer"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_centerInParent="true"
+			android:orientation="horizontal"
+			android:gravity="center"
+			android:background="@drawable/bg_size_pill">
+
+			<EditText
+				android:id="@+id/etBatchWidthValue"
+				android:layout_width="48dp"
+				android:layout_height="wrap_content"
+				android:text="0"
+				android:textColor="@color/sizeTextColor"
+				android:textSize="16sp"
+				android:textAlignment="center"
+				android:gravity="center"
+				android:background="@null"
+				android:inputType="number"
+				android:maxLength="5"
+				android:singleLine="true"
+				android:imeOptions="actionNext"
+				android:padding="4dp" />
+
+			<TextView
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text=" × "
+				android:textColor="@color/sizeTextColor"
+				android:textSize="16sp" />
+
+			<EditText
+				android:id="@+id/etBatchHeightValue"
+				android:layout_width="48dp"
+				android:layout_height="wrap_content"
+				android:text="0"
+				android:textColor="@color/sizeTextColor"
+				android:textSize="16sp"
+				android:textAlignment="center"
+				android:gravity="center"
+				android:background="@null"
+				android:inputType="number"
+				android:maxLength="5"
+				android:singleLine="true"
+				android:imeOptions="actionDone"
+				android:padding="4dp" />
+
+		</LinearLayout>
+
+		<TextView
+			android:id="@+id/btnBatchAnchor"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_centerVertical="true"
+			android:layout_toStartOf="@id/batchSizeDisplayContainer"
+			android:layout_marginEnd="8dp"
+			android:background="@drawable/bg_size_pill"
+			android:textColor="@color/sizeTextColor"
+			android:textSize="14sp"
+			android:gravity="center"
+			android:clickable="true"
+			android:focusable="true"
+			android:paddingLeft="14dp"
+			android:paddingRight="14dp"
+			android:paddingTop="8dp"
+			android:paddingBottom="8dp"
+			tools:text="居中" />
+
+	</RelativeLayout>
+
+</LinearLayout>

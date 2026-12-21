@@ -1,0 +1,234 @@
+<FrameLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:id="@+id/mainRootLayout"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:background="@color/homeBackground">
+
+	<ScrollView
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:fillViewport="true"
+		android:scrollbars="none"
+		android:overScrollMode="ifContentScrolls">
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:orientation="vertical"
+			android:gravity="center"
+			android:paddingTop="56dp"
+			android:paddingBottom="24dp"
+			android:paddingLeft="28dp"
+			android:paddingRight="28dp">
+
+			<LinearLayout
+				android:id="@+id/cardModeSingle"
+				android:layout_width="match_parent"
+				android:layout_height="120dp"
+				android:elevation="2dp"
+				android:layout_marginBottom="16dp"
+				android:background="@drawable/bg_mode_card_home"
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:paddingLeft="24dp"
+				android:paddingRight="24dp"
+				android:clickable="true"
+				android:focusable="true"
+				android:foreground="?android:attr/selectableItemBackground">
+
+				<View
+					android:layout_width="6dp"
+					android:layout_height="52dp"
+					android:background="@drawable/bg_mode_accent_bar" />
+
+				<LinearLayout
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_weight="1"
+					android:layout_marginStart="18dp"
+					android:orientation="vertical">
+
+					<TextView
+						android:id="@+id/tvModeSingle"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="@string/mode_single"
+						android:textSize="20sp"
+						android:textStyle="bold"
+						android:textColor="@color/homeTextPrimary" />
+
+					<TextView
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="6dp"
+						android:text="@string/mode_single_subtitle"
+						android:textSize="13sp"
+						android:textColor="@color/homeTextSecondary" />
+
+				</LinearLayout>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/cardModeBatch"
+				android:layout_width="match_parent"
+				android:layout_height="120dp"
+				android:elevation="2dp"
+				android:layout_marginBottom="16dp"
+				android:background="@drawable/bg_mode_card_home"
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:paddingLeft="24dp"
+				android:paddingRight="24dp"
+				android:clickable="true"
+				android:focusable="true"
+				android:foreground="?android:attr/selectableItemBackground">
+
+				<View
+					android:layout_width="6dp"
+					android:layout_height="52dp"
+					android:background="@drawable/bg_mode_accent_bar0" />
+
+				<LinearLayout
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_weight="1"
+					android:layout_marginStart="18dp"
+					android:orientation="vertical">
+
+					<TextView
+						android:id="@+id/tvModeBatch"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="@string/mode_batch"
+						android:textSize="20sp"
+						android:textStyle="bold"
+						android:textColor="@color/homeTextPrimary" />
+
+					<TextView
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="6dp"
+						android:text="@string/mode_batch_subtitle"
+						android:textSize="13sp"
+						android:textColor="@color/homeTextSecondary" />
+
+				</LinearLayout>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/cardModeLongImage"
+				android:layout_width="match_parent"
+				android:layout_height="120dp"
+				android:elevation="2dp"
+				android:layout_marginBottom="16dp"
+				android:background="@drawable/bg_mode_card_home"
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:paddingLeft="24dp"
+				android:paddingRight="24dp"
+				android:clickable="true"
+				android:focusable="true"
+				android:foreground="?android:attr/selectableItemBackground">
+
+				<View
+					android:layout_width="6dp"
+					android:layout_height="52dp"
+					android:background="@drawable/bg_mode_accent_bar1" />
+
+				<LinearLayout
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_weight="1"
+					android:layout_marginStart="18dp"
+					android:orientation="vertical">
+
+					<TextView
+						android:id="@+id/tvModeLongImage"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="@string/mode_long_image"
+						android:textSize="20sp"
+						android:textStyle="bold"
+						android:textColor="@color/homeTextPrimary" />
+
+					<TextView
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="6dp"
+						android:text="@string/mode_long_image_subtitle"
+						android:textSize="13sp"
+						android:textColor="@color/homeTextSecondary" />
+
+				</LinearLayout>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/cardModeUpscale"
+				android:layout_width="match_parent"
+				android:layout_height="120dp"
+				android:elevation="2dp"
+				android:background="@drawable/bg_mode_card_home"
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:paddingLeft="24dp"
+				android:paddingRight="24dp"
+				android:clickable="true"
+				android:focusable="true"
+				android:foreground="?android:attr/selectableItemBackground">
+
+				<View
+					android:layout_width="6dp"
+					android:layout_height="52dp"
+					android:background="@drawable/bg_mode_accent_bar2" />
+
+				<LinearLayout
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_weight="1"
+					android:layout_marginStart="18dp"
+					android:orientation="vertical">
+
+					<TextView
+						android:id="@+id/tvModeUpscale"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="@string/mode_upscale"
+						android:textSize="20sp"
+						android:textStyle="bold"
+						android:textColor="@color/homeTextPrimary" />
+
+					<TextView
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="6dp"
+						android:text="@string/mode_upscale_subtitle"
+						android:textSize="13sp"
+						android:textColor="@color/homeTextSecondary" />
+
+				</LinearLayout>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+	</ScrollView>
+
+	<ImageButton
+		android:id="@+id/btnThemeToggle"
+		android:layout_width="44dp"
+		android:layout_height="44dp"
+		android:layout_gravity="top|end"
+		android:layout_marginTop="16dp"
+		android:layout_marginEnd="16dp"
+		android:padding="10dp"
+		android:background="@null"
+		android:contentDescription="@string/theme_toggle_content_description"
+		android:src="@drawable/ic_theme_sun"
+		app:tint="@color/colorPrimary" />
+
+</FrameLayout>

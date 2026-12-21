@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:orientation="vertical"
+	android:background="@drawable/bg_bottom_sheet"
+	android:paddingTop="8dp"
+	android:paddingLeft="24dp"
+	android:paddingRight="24dp"
+	android:paddingBottom="28dp">
+
+	<View
+		android:layout_width="40dp"
+		android:layout_height="4dp"
+		android:layout_gravity="center_horizontal"
+		android:layout_marginBottom="16dp"
+		android:background="@color/hairlineDivider" />
+
+	<TextView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center_horizontal"
+		android:text="@string/dialog_add_template"
+		android:textSize="17sp"
+		android:textStyle="bold"
+		android:textColor="@color/textPrimary"
+		android:layout_marginBottom="16dp" />
+
+	<TextView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center_horizontal"
+		android:text="@string/dialog_choose_size"
+		android:textColor="@color/textSecondary"
+		android:textSize="13sp"
+		android:layout_marginBottom="8dp" />
+
+	<LinearLayout
+		android:id="@+id/addTemplateSizeContainer"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center_horizontal"
+		android:orientation="horizontal"
+		android:gravity="center"
+		android:background="@drawable/bg_size_pill"
+		android:layout_marginBottom="20dp">
+
+		<EditText
+			android:id="@+id/etAddTemplateWidth"
+			android:layout_width="64dp"
+			android:layout_height="wrap_content"
+			android:textColor="@color/sizeTextColor"
+			android:textSize="18sp"
+			android:textAlignment="center"
+			android:gravity="center"
+			android:background="@null"
+			android:inputType="number"
+			android:maxLength="5"
+			android:singleLine="true"
+			android:imeOptions="actionNext"
+			android:padding="4dp"
+			tools:text="1080" />
+
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text=" × "
+			android:textColor="@color/sizeTextColor"
+			android:textSize="18sp" />
+
+		<EditText
+			android:id="@+id/etAddTemplateHeight"
+			android:layout_width="64dp"
+			android:layout_height="wrap_content"
+			android:textColor="@color/sizeTextColor"
+			android:textSize="18sp"
+			android:textAlignment="center"
+			android:gravity="center"
+			android:background="@null"
+			android:inputType="number"
+			android:maxLength="5"
+			android:singleLine="true"
+			android:imeOptions="actionDone"
+			android:padding="4dp"
+			tools:text="1920" />
+
+	</LinearLayout>
+
+	<TextView
+		android:id="@+id/tvChooseAnchorLabel"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="@string/dialog_choose_anchor"
+		android:textColor="@color/textSecondary"
+		android:textSize="13sp"
+		android:layout_marginBottom="8dp" />
+
+	<include
+		android:id="@+id/anchorPickerInclude"
+		layout="@layout/view_anchor_picker" />
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:orientation="horizontal"
+		android:layout_marginTop="24dp">
+
+		<TextView
+			android:id="@+id/btnAddTemplateCancel"
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:layout_marginEnd="8dp"
+			android:text="@string/dialog_cancel"
+			android:textColor="@color/colorPrimary"
+			android:textSize="15sp"
+			android:gravity="center"
+			android:background="@drawable/bg_button_secondary_light"
+			android:paddingTop="13dp"
+			android:paddingBottom="13dp"
+			android:clickable="true"
+			android:focusable="true" />
+
+		<TextView
+			android:id="@+id/btnAddTemplateConfirm"
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:layout_marginStart="8dp"
+			android:text="@string/dialog_confirm"
+			android:textColor="@color/white"
+			android:textSize="15sp"
+			android:gravity="center"
+			android:background="@drawable/bg_button_primary"
+			android:paddingTop="13dp"
+			android:paddingBottom="13dp"
+			android:clickable="true"
+			android:focusable="true" />
+
+	</LinearLayout>
+
+</LinearLayout>

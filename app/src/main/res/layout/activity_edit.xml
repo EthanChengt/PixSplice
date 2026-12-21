@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/editRootLayout"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:background="@color/editBackground">
+
+	<Pix.Splice.CropImageView
+		android:id="@+id/cropImageView"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_above="@id/bottomBar"
+		android:layout_alignParentTop="true"
+		android:background="@color/black" />
+
+	<ImageButton
+		android:id="@+id/btnCanvasBackgroundToggle"
+		android:layout_width="40dp"
+		android:layout_height="40dp"
+		android:layout_alignParentTop="true"
+		android:layout_alignParentEnd="true"
+		android:layout_margin="12dp"
+		android:padding="8dp"
+		android:background="@drawable/bg_size_pill"
+		android:contentDescription="@string/canvas_background_toggle_content_description"
+		android:src="@drawable/ic_canvas_background_toggle" />
+
+	<LinearLayout
+		android:id="@+id/sharpModeToggleContainer"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_alignParentTop="true"
+		android:layout_alignParentStart="true"
+		android:layout_margin="12dp"
+		android:orientation="horizontal"
+		android:gravity="center"
+		android:background="@drawable/bg_size_pill"
+		android:clickable="true"
+		android:focusable="true">
+
+		<TextView
+			android:id="@+id/tvSharpModeLabel"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/sharp_pixel_toggle_on"
+			android:textColor="@color/sizeTextColor"
+			android:textSize="13sp" />
+
+	</LinearLayout>
+
+	<TextView
+		android:id="@+id/btnResetToUnified"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_alignParentTop="true"
+		android:layout_toEndOf="@id/sharpModeToggleContainer"
+		android:layout_marginTop="12dp"
+		android:layout_marginStart="8dp"
+		android:text="@string/dialog_adjust_reset"
+		android:textColor="@color/sizeTextColor"
+		android:textSize="13sp"
+		android:background="@drawable/bg_size_pill"
+		android:clickable="true"
+		android:focusable="true"
+		android:visibility="gone" />
+
+	<RelativeLayout
+		android:id="@+id/bottomBar"
+		android:layout_width="match_parent"
+		android:layout_height="76dp"
+		android:layout_alignParentBottom="true"
+		android:background="@color/bottomBarBackground"
+		android:elevation="4dp">
+
+		<Button
+			android:id="@+id/btnTemplate"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_alignParentStart="true"
+			android:layout_centerVertical="true"
+			android:layout_marginStart="20dp"
+			android:text="@string/btn_template"
+			android:background="@drawable/bg_button_secondary_light"
+			android:textColor="@color/colorPrimary"
+			android:textSize="14sp"
+			android:paddingLeft="20dp"
+			android:paddingRight="20dp"
+			android:paddingTop="11dp"
+			android:paddingBottom="11dp" />
+
+		<Button
+			android:id="@+id/btnSave"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_alignParentEnd="true"
+			android:layout_centerVertical="true"
+			android:layout_marginEnd="20dp"
+			android:text="@string/btn_save"
+			android:background="@drawable/bg_button_primary"
+			android:textColor="@color/white"
+			android:textSize="14sp"
+			android:paddingLeft="24dp"
+			android:paddingRight="24dp"
+			android:paddingTop="11dp"
+			android:paddingBottom="11dp" />
+
+		<LinearLayout
+			android:id="@+id/sizeDisplayContainer"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_centerInParent="true"
+			android:orientation="horizontal"
+			android:gravity="center"
+			android:background="@drawable/bg_size_pill">
+
+			<EditText
+				android:id="@+id/etWidthValue"
+				android:layout_width="48dp"
+				android:layout_height="wrap_content"
+				android:text="0"
+				android:textColor="@color/sizeTextColor"
+				android:textSize="16sp"
+				android:textAlignment="center"
+				android:gravity="center"
+				android:background="@null"
+				android:inputType="number"
+				android:maxLength="5"
+				android:singleLine="true"
+				android:imeOptions="actionNext"
+				android:padding="4dp" />
+
+			<TextView
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text=" × "
+				android:textColor="@color/sizeTextColor"
+				android:textSize="16sp" />
+
+			<EditText
+				android:id="@+id/etHeightValue"
+				android:layout_width="48dp"
+				android:layout_height="wrap_content"
+				android:text="0"
+				android:textColor="@color/sizeTextColor"
+				android:textSize="16sp"
+				android:textAlignment="center"
+				android:gravity="center"
+				android:background="@null"
+				android:inputType="number"
+				android:maxLength="5"
+				android:singleLine="true"
+				android:imeOptions="actionDone"
+				android:padding="4dp" />
+
+		</LinearLayout>
+
+	</RelativeLayout>
+
+	<ProgressBar
+		android:id="@+id/editLoadingProgress"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_centerInParent="true"
+		android:indeterminate="true"
+		android:visibility="gone" />
+
+</RelativeLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<color name="homeBackground">#121212</color>
+	<color name="homeTextPrimary">#F2F2F2</color>
+	<color name="homeTextSecondary">#A8ACB3</color>
+	<color name="homeCardBackground">#1E1E1E</color>
+	<color name="homeCardPressedBackground">#2A2A2A</color>
+	<color name="homeDividerColor">#333333</color>
+	<color name="editBackground">#121212</color>
+	<color name="bottomBarBackground">#1E1E1E</color>
+	<color name="sizeTextColor">#F2F2F2</color>
+	<color name="textPrimary">#F2F2F2</color>
+	<color name="textSecondary">#A8ACB3</color>
+	<color name="surfaceBackground">#121212</color>
+	<color name="cardSurface">#1E1E1E</color>
+	<color name="cardSurfacePressed">#2A2A2A</color>
+	<color name="hairlineDivider">#333333</color>
+	<color name="templateItemBackground">#232323</color>
+	<color name="templateItemPressed">#2C2C2C</color>
+	<color name="orientationTagBackground">#26433F</color>
+	<color name="thumbPlaceholder">#2A2A2A</color>
+	<color name="deleteButtonPressedBackground">#3A2323</color>
+</resources>

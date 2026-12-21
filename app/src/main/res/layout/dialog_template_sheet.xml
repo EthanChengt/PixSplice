@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:orientation="vertical"
+	android:background="@drawable/bg_bottom_sheet"
+	android:paddingTop="8dp"
+	android:paddingBottom="24dp">
+
+	<View
+		android:layout_width="40dp"
+		android:layout_height="4dp"
+		android:layout_gravity="center_horizontal"
+		android:layout_marginBottom="8dp"
+		android:background="@color/hairlineDivider" />
+
+	<TextView
+		android:id="@+id/optionAddTemplate"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:text="@string/dialog_add_template"
+		android:textSize="17sp"
+		android:textColor="@color/textPrimary"
+		android:gravity="center"
+		android:paddingTop="18dp"
+		android:paddingBottom="18dp"
+		android:clickable="true"
+		android:focusable="true"
+		android:background="?android:attr/selectableItemBackground" />
+
+	<View
+		android:layout_width="match_parent"
+		android:layout_height="1dp"
+		android:layout_marginLeft="24dp"
+		android:layout_marginRight="24dp"
+		android:background="@color/hairlineDivider" />
+
+	<TextView
+		android:id="@+id/optionUseTemplate"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:text="@string/dialog_use_template"
+		android:textSize="17sp"
+		android:textColor="@color/textPrimary"
+		android:gravity="center"
+		android:paddingTop="18dp"
+		android:paddingBottom="18dp"
+		android:clickable="true"
+		android:focusable="true"
+		android:background="?android:attr/selectableItemBackground" />
+
+</LinearLayout>

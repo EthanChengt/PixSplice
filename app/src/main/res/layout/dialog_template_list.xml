@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:orientation="vertical"
+	android:background="@drawable/bg_bottom_sheet"
+	android:paddingTop="8dp"
+	android:paddingBottom="24dp">
+
+	<View
+		android:layout_width="40dp"
+		android:layout_height="4dp"
+		android:layout_gravity="center_horizontal"
+		android:layout_marginBottom="12dp"
+		android:background="@color/hairlineDivider" />
+
+	<TextView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center_horizontal"
+		android:text="@string/dialog_use_template"
+		android:textSize="17sp"
+		android:textStyle="bold"
+		android:textColor="@color/textPrimary"
+		android:layout_marginBottom="4dp" />
+
+	<TextView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center_horizontal"
+		android:text="@string/template_operation_hint"
+		android:textSize="12sp"
+		android:textColor="@color/textSecondary"
+		android:layout_marginBottom="14dp" />
+
+	<androidx.recyclerview.widget.RecyclerView
+		android:id="@+id/rvTemplateList"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:paddingLeft="16dp"
+		android:paddingRight="16dp"
+		android:clipToPadding="false" />
+
+	<TextView
+		android:id="@+id/tvTemplateListEmpty"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:text="@string/toast_template_list_empty"
+		android:textColor="@color/textSecondary"
+		android:textSize="14sp"
+		android:gravity="center"
+		android:padding="32dp"
+		android:visibility="gone" />
+
+</LinearLayout>

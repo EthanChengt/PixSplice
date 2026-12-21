@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/longImageRootLayout"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:background="@color/editBackground">
+
+	<RelativeLayout
+		android:id="@+id/longImageBottomBar"
+		android:layout_width="match_parent"
+		android:layout_height="64dp"
+		android:layout_alignParentBottom="true"
+		android:background="@color/bottomBarBackground"
+		android:elevation="4dp"
+		android:paddingLeft="12dp"
+		android:paddingRight="12dp">
+
+		<Button
+			android:id="@+id/btnStitchAdd"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_alignParentStart="true"
+			android:layout_centerVertical="true"
+			android:text="@string/btn_stitch_add"
+			android:background="@drawable/bg_button_secondary_light"
+			android:textColor="@color/colorPrimary"
+			android:textSize="14sp"
+			android:paddingLeft="20dp"
+			android:paddingRight="20dp"
+			android:paddingTop="11dp"
+			android:paddingBottom="11dp" />
+
+		<Button
+			android:id="@+id/btnStitchReorder"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_centerInParent="true"
+			android:text="@string/btn_stitch_reorder"
+			android:background="@drawable/bg_button_secondary_light"
+			android:textColor="@color/colorPrimary"
+			android:textSize="14sp"
+			android:paddingLeft="20dp"
+			android:paddingRight="20dp"
+			android:paddingTop="11dp"
+			android:paddingBottom="11dp" />
+
+		<Button
+			android:id="@+id/btnStitchSave"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_alignParentEnd="true"
+			android:layout_centerVertical="true"
+			android:text="@string/btn_save"
+			android:background="@drawable/bg_button_primary"
+			android:textColor="@color/white"
+			android:textSize="14sp"
+			android:paddingLeft="24dp"
+			android:paddingRight="24dp"
+			android:paddingTop="11dp"
+			android:paddingBottom="11dp" />
+
+	</RelativeLayout>
+
+	<Pix.Splice.BounceScrollView
+		android:id="@+id/longImageVerticalScroll"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_alignParentTop="true"
+		android:layout_above="@id/longImageBottomBar"
+		android:fillViewport="true"
+		android:scrollbars="none">
+
+		<FrameLayout
+			android:id="@+id/longImagePreviewContainerVertical"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content" />
+
+	</Pix.Splice.BounceScrollView>
+
+	<Pix.Splice.BounceHorizontalScrollView
+		android:id="@+id/longImageHorizontalScroll"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_alignParentTop="true"
+		android:layout_above="@id/longImageBottomBar"
+		android:fillViewport="true"
+		android:scrollbars="none"
+		android:visibility="gone">
+
+		<FrameLayout
+			android:id="@+id/longImagePreviewContainerHorizontal"
+			android:layout_width="wrap_content"
+			android:layout_height="match_parent" />
+
+	</Pix.Splice.BounceHorizontalScrollView>
+
+	<TextView
+		android:id="@+id/tvLongImageEmpty"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_alignParentTop="true"
+		android:layout_above="@id/longImageBottomBar"
+		android:layout_centerHorizontal="true"
+		android:layout_marginTop="80dp"
+		android:text="@string/toast_no_image"
+		android:textColor="@color/textSecondary"
+		android:textSize="14sp"
+		android:visibility="gone" />
+
+	<LinearLayout
+		android:id="@+id/sharpModeToggleContainer"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_alignParentTop="true"
+		android:layout_alignParentStart="true"
+		android:layout_margin="12dp"
+		android:orientation="horizontal"
+		android:gravity="center"
+		android:background="@drawable/bg_size_pill"
+		android:clickable="true"
+		android:focusable="true">
+
+		<TextView
+			android:id="@+id/tvSharpModeLabel"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/sharp_pixel_toggle_on"
+			android:textColor="@color/sizeTextColor"
+			android:textSize="13sp" />
+
+	</LinearLayout>
+
+	<LinearLayout
+		android:id="@+id/directionToggleContainer"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_alignParentTop="true"
+		android:layout_centerHorizontal="true"
+		android:layout_margin="12dp"
+		android:orientation="horizontal"
+		android:gravity="center"
+		android:background="@drawable/bg_size_pill"
+		android:clickable="true"
+		android:focusable="true">
+
+		<TextView
+			android:id="@+id/tvDirectionLabel"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/stitch_direction_vertical"
+			android:textColor="@color/sizeTextColor"
+			android:textSize="13sp" />
+
+	</LinearLayout>
+
+	<LinearLayout
+		android:id="@+id/cropScopeToggleContainer"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_alignParentTop="true"
+		android:layout_alignParentEnd="true"
+		android:layout_margin="12dp"
+		android:orientation="horizontal"
+		android:gravity="center"
+		android:background="@drawable/bg_size_pill"
+		android:clickable="true"
+		android:focusable="true">
+
+		<TextView
+			android:id="@+id/tvCropScopeLabel"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/stitch_crop_scope_individual"
+			android:textColor="@color/sizeTextColor"
+			android:textSize="13sp" />
+
+	</LinearLayout>
+
+	<ProgressBar
+		android:id="@+id/longImageSavingProgress"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_centerInParent="true"
+		android:visibility="gone" />
+
+</RelativeLayout>

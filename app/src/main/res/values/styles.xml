@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+		<item name="colorPrimary">@color/colorPrimary</item>
+		<item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+		<item name="colorAccent">@color/colorAccent</item>
+		<item name="android:windowBackground">@color/homeBackground</item>
+		<item name="android:statusBarColor">@android:color/transparent</item>
+		<item name="android:navigationBarColor">@color/colorPrimaryDark</item>
+	</style>
+
+	<style name="AppTheme.Editor">
+		<item name="android:windowBackground">@color/editBackground</item>
+	</style>
+
+	<style name="BottomSheetDialogTheme" parent="Theme.AppCompat.DayNight.Dialog">
+		<item name="android:windowBackground">@android:color/transparent</item>
+		<item name="android:windowNoTitle">true</item>
+		<item name="android:windowIsFloating">true</item>
+		<item name="android:backgroundDimEnabled">true</item>
+		<item name="android:windowMinWidthMajor">100%</item>
+		<item name="android:windowMinWidthMinor">100%</item>
+		<item name="android:windowAnimationStyle">@style/BottomSheetAnimation</item>
+	</style>
+
+	<style name="BottomSheetAnimation" parent="@android:style/Animation.Dialog">
+		<item name="android:windowEnterAnimation">@anim/sheet_enter</item>
+		<item name="android:windowExitAnimation">@anim/sheet_exit</item>
+	</style>
+
+	<style name="AnchorCell">
+		<item name="android:layout_width">0dp</item>
+		<item name="android:layout_height">48dp</item>
+		<item name="android:layout_columnWeight">1</item>
+		<item name="android:layout_gravity">fill_horizontal</item>
+		<item name="android:layout_margin">3dp</item>
+		<item name="android:gravity">center</item>
+		<item name="android:textSize">13sp</item>
+		<item name="android:textColor">@color/anchor_cell_text</item>
+		<item name="android:background">@drawable/bg_anchor_cell</item>
+		<item name="android:clickable">true</item>
+		<item name="android:focusable">true</item>
+	</style>
+
+	<style name="UpscaleChip">
+		<item name="android:layout_width">0dp</item>
+		<item name="android:layout_height">38dp</item>
+		<item name="android:layout_weight">1</item>
+		<item name="android:layout_margin">3dp</item>
+		<item name="android:gravity">center</item>
+		<item name="android:textSize">14sp</item>
+		<item name="android:textColor">@color/anchor_cell_text</item>
+		<item name="android:background">@drawable/bg_anchor_cell</item>
+		<item name="android:clickable">true</item>
+		<item name="android:focusable">true</item>
+	</style>
+
+	<style name="UpscaleLabel">
+		<item name="android:layout_width">wrap_content</item>
+		<item name="android:layout_height">wrap_content</item>
+		<item name="android:layout_marginTop">10dp</item>
+		<item name="android:textSize">13sp</item>
+		<item name="android:textColor">@color/textSecondary</item>
+	</style>
+</resources>

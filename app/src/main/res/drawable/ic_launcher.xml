@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:aapt="http://schemas.android.com/aapt"
+	android:width="108dp"
+	android:height="108dp"
+	android:viewportWidth="1024"
+	android:viewportHeight="1024">
+
+	<path
+		android:pathData="M224,0 H800 A224,224 0 0 1 1024,224 V800 A224,224 0 0 1 800,1024 H224 A224,224 0 0 1 0,800 V224 A224,224 0 0 1 224,0 Z">
+		<aapt:attr name="android:fillColor">
+			<gradient
+				android:type="linear"
+				android:startX="100"
+				android:startY="60"
+				android:endX="930"
+				android:endY="970"
+				android:startColor="#39C5BB"
+				android:endColor="#66CCFF" />
+		</aapt:attr>
+	</path>
+
+	<path
+		android:pathData="M368,208 H244 A36,36 0 0 0 208,244 V368"
+		android:strokeColor="#80FFFFFF"
+		android:strokeWidth="36"
+		android:strokeLineCap="round"
+		android:fillColor="#00000000" />
+	<path
+		android:pathData="M656,208 H780 A36,36 0 0 1 816,244 V368"
+		android:strokeColor="#80FFFFFF"
+		android:strokeWidth="36"
+		android:strokeLineCap="round"
+		android:fillColor="#00000000" />
+	<path
+		android:pathData="M208,656 V780 A36,36 0 0 0 244,816 H368"
+		android:strokeColor="#80FFFFFF"
+		android:strokeWidth="36"
+		android:strokeLineCap="round"
+		android:fillColor="#00000000" />
+	<path
+		android:pathData="M816,656 V780 A36,36 0 0 1 780,816 H656"
+		android:strokeColor="#80FFFFFF"
+		android:strokeWidth="36"
+		android:strokeLineCap="round"
+		android:fillColor="#00000000" />
+
+	<path
+		android:pathData="M348,304 H676 A44,44 0 0 1 720,348 V448 A44,44 0 0 1 676,492 H348 A44,44 0 0 1 304,448 V348 A44,44 0 0 1 348,304 Z">
+		<aapt:attr name="android:fillColor">
+			<gradient
+				android:type="linear"
+				android:startX="512"
+				android:startY="290"
+				android:endX="512"
+				android:endY="730"
+				android:startColor="#FFFFFF"
+				android:endColor="#DEE6FF" />
+		</aapt:attr>
+	</path>
+
+	<path
+		android:pathData="M348,532 H676 A44,44 0 0 1 720,576 V676 A44,44 0 0 1 676,720 H348 A44,44 0 0 1 304,676 V576 A44,44 0 0 1 348,532 Z">
+		<aapt:attr name="android:fillColor">
+			<gradient
+				android:type="linear"
+				android:startX="512"
+				android:startY="290"
+				android:endX="512"
+				android:endY="730"
+				android:startColor="#FFFFFF"
+				android:endColor="#DEE6FF" />
+		</aapt:attr>
+	</path>
+
+</vector>

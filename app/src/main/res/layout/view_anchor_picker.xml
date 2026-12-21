@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/anchorGrid"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:columnCount="3"
+	android:rowCount="3"
+	android:alignmentMode="alignBounds"
+	android:useDefaultMargins="false">
+
+	<TextView
+		android:id="@+id/anchorTopLeft"
+		style="@style/AnchorCell"
+		android:text="@string/anchor_top_left" />
+
+	<TextView
+		android:id="@+id/anchorTopCenter"
+		style="@style/AnchorCell"
+		android:text="@string/anchor_top_center" />
+
+	<TextView
+		android:id="@+id/anchorTopRight"
+		style="@style/AnchorCell"
+		android:text="@string/anchor_top_right" />
+
+	<TextView
+		android:id="@+id/anchorCenterLeft"
+		style="@style/AnchorCell"
+		android:text="@string/anchor_center_left" />
+
+	<TextView
+		android:id="@+id/anchorCenter"
+		style="@style/AnchorCell"
+		android:text="@string/anchor_center" />
+
+	<TextView
+		android:id="@+id/anchorCenterRight"
+		style="@style/AnchorCell"
+		android:text="@string/anchor_center_right" />
+
+	<TextView
+		android:id="@+id/anchorBottomLeft"
+		style="@style/AnchorCell"
+		android:text="@string/anchor_bottom_left" />
+
+	<TextView
+		android:id="@+id/anchorBottomCenter"
+		style="@style/AnchorCell"
+		android:text="@string/anchor_bottom_center" />
+
+	<TextView
+		android:id="@+id/anchorBottomRight"
+		style="@style/AnchorCell"
+		android:text="@string/anchor_bottom_right" />
+
+</GridLayout>
